@@ -112,6 +112,16 @@ url: "https://youtu.be/qixyRRG9ZoA",
 type: "youtube"
 },
 {
+title: "Teorias da Conspiração no Universo",
+url: "https://geo.dailymotion.com/player/PLAYER_ID.html?video=x8xq9kw",
+type: "dailymotion"
+},
+{
+title: "Pasteur e Koch - Medicina e revolução",
+url: "https://vkvideo.ru/video-243821613_456239017",
+type: "vkvideo"
+},
+{
 title: "TV ECT",
     url: "https://youtu.be/7t_vyWPGD2s?si=Zn70raI1AmqbZHxP",
     type: "youtube"
