@@ -3,7 +3,7 @@
 // Tipos suportados: 'youtube', 'vimeo', 'googledrive', 'dailymotion'
 
 // Preencha com o Player ID do seu Dailymotion Studio (não é o ID do vídeo).
-const dailymotionPlayerId = "";
+const dailymotionPlayerId = "x8lr5";
 
 const schedule = [
     {
