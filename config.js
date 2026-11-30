@@ -113,7 +113,7 @@ type: "youtube"
 },
 {
 title: "Teorias da Conspiração no Universo",
-url: "https://geo.dailymotion.com/player/PLAYER_ID.html?video=x8xq9kw",
+url: "https://dai.ly/x8xq9kw",
 type: "dailymotion"
 },
 {
