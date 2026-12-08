@@ -7,8 +7,8 @@ const dailymotionPlayerId = "x8lr5";
 
 const schedule = [
     {
-title: '🎬 <a href="https://drive.google.com/file/d/106y91gXqE4mzJFRHpWiHit35JsfjW-gA/preview" target="_blank" style="color: #4CAF50; font-weight: bold;">Programação da semana</a> |27ª Aula - ECT1 - Temáticas de Ciências para o ensino fundamental - Astronomia - Terra, Sol e Lua', // 50min49s
-url: "https://youtu.be/vQpdPRxLtVk",
+title: '🎬 <a href="https://drive.google.com/file/d/1MPSTqFZ2J2mdtW0CWJmxO0sWIOUUiY7L/view?usp=sharing" target="_blank" style="color: #4CAF50; font-weight: bold;">Programação da semana</a> |Promoção do Letramento Científico no Ensino de Ciência: uma proposta motivacional/estética dentro da Teoriação Polilógica', // 12min15s
+url: "https://youtu.be/UeKLjQh8eoc",
 type: "youtube"
 },
 {
@@ -17,9 +17,9 @@ title: "TV ECT",
     type: "youtube"
 },
 {
-title: "28ª Aula - ECT1 - A linguagem e interações discursivas na formação e desenvolvimento de conceitos científicos", // 40min25s
-url: "https://youtu.be/J8uLjEjB-3o",
-type: "youtube"
+title: "Nunca deixe de Lembrar (2018)", // 3h09min04s
+url: "https://vkvideo.ru/video-243821613_456239059",
+type: "vkvideo"
 },
 {
 title: "TV ECT",
@@ -27,8 +27,38 @@ title: "TV ECT",
     type: "youtube"
 },
 {
-title: "A Chegada (2016)", // 1h56min26s
-url: "https://drive.google.com/file/d/17ZTQ4VaUwM_m7immHx4XDWvR_fc1K0Vt/preview",
+title: "Arcimboldo - O segredo sombrio por trás das faces de frutas", // 14min57s
+url: "https://youtu.be/UE_fnen4YpE",
+type: "youtube"
+},
+{
+title: "O que é Teoria da Complexidade - A Nova Ciência", // 56min24s
+url: "https://youtu.be/g32M7Q-cNo4",
+type: "youtube"
+},
+{
+title: "Babel (2006)", // 2h23min14s
+url: "https://vkvideo.ru/video-243821613_456239057",
+type: "vkvideo"
+},
+{
+title: "TV ECT",
+    url: "https://youtu.be/7t_vyWPGD2s?si=Zn70raI1AmqbZHxP",
+    type: "youtube"
+},
+{
+title: "Os lobos nunca choram (1983)", // 1h45min26s
+url: "https://vkvideo.ru/video381387660_456239435",
+type: "vkvideo"
+},
+{
+title: "TV ECT",
+    url: "https://youtu.be/7t_vyWPGD2s?si=Zn70raI1AmqbZHxP",
+    type: "youtube"
+},
+{
+title: "Avatar (2009)", // 2h58min09s
+url: "ttps://drive.google.com/file/d/1OplTfTxhfJsFta5LgO1YG-JdklN2VlL8/preview",
 type: "googledrive"
 },
 {
@@ -37,13 +67,13 @@ title: "TV ECT",
     type: "youtube"
 },
 {
-title: "A Língua das Mariposas (1999)", // 1h31min32s
-url: "https://youtu.be/4gN6Z5sS1qo",
-type: "youtube"
+title: "Soul (2020)", // 1h40min31s
+url: "https://drive.google.com/file/d/1sfBv9Cb1XcwtDDVSV5ZfFBlVAxWUgS1f/preview",
+type: "googledrive"
 },
 {
-title: "Asteroides, a origem da vida (2025)", // 52min25s
-url: "https://youtu.be/JaxkkcfcQdg",
+title: "Estética, Educação e Didática Filosófica Mínima", // 1h03min36s
+url: "https://youtu.be/fu3cbtoA2Nw",
 type: "youtube"
 },
 {
@@ -52,13 +82,13 @@ title: "TV ECT",
     type: "youtube"
 },
 {
-title: "Cosmos Possíveis - Neil deGrasse Tyson (2020)", // 43min48s
-url: "https://drive.google.com/file/d/16tTsXns1O1GH64tZobHYMLsU60lszxQu/preview",
-type: "googledrive"
+title: "A Educação Proibida (2012)", // 2h25min38s
+url: "https://youtu.be/OTerSwwxR9Y",
+type: "youtube"
 },
 {
-title: "O Universo - Mistérios da Lua", // 1h14min06s
-url: "https://youtu.be/c1S7eiZe2F8",
+title: "Quando Sinto que Já Sei (2014)", // 1h18min29s
+url: "https://youtu.be/HX6P6P3x1Qg?si=1wSahc2SY2gTjiPK",
 type: "youtube"
 },
 {
@@ -67,58 +97,28 @@ title: "TV ECT",
     type: "youtube"
 },
 {
-title: "Nossa Lua (2018)", // 57min48s
-url: "https://youtu.be/ZdtHvZ6MjAU",
+title: "Ser e Ter (2002)", // 1h40min05s
+url: "https://youtu.be/S3NvjK3iHQk",
 type: "youtube"
 },
 {
-title: "Viagem pelas Planetas do Sistema Solar", // 1h24min33s
-url: "https://youtu.be/AGjupmsA-Bk",
+title: "Entrevista com Edgar Morin (2000) - Roda Viva", // 1h27min43s
+url: "https://youtu.be/AOBIl0WbPo8",
 type: "youtube"
 },
 {
-title: "TV ECT",
-    url: "https://youtu.be/7t_vyWPGD2s?si=Zn70raI1AmqbZHxP",
-    type: "youtube"
-},
-{
-title: "Nell (1994)", // 1h48min01s
-url: "https://drive.google.com/file/d/1oj3-K5wLbhPY2v3uEgipsLNZNZu0--Ag/preview",
-type: "googledrive"
-},
-{
-title: "O Céu de Outubro (1999)", // 1h46min28s
-url: "https://drive.google.com/file/d/17vwMhZKRMWKFRAe5eg7WAOZvAUh1XS7U/preview",
-type: "googledrive"
-},
-{
-title: "TV ECT",
-    url: "https://youtu.be/7t_vyWPGD2s?si=Zn70raI1AmqbZHxP",
-    type: "youtube"
-},
-{
-title: "Grandes Educadores - Lev Vygotsky", // 44min39s
-url: "https://youtu.be/T1sDZNSTuyE",
-type: "youtube"
-},
-{
-title: "Ensino comunicativo de matemática e ciências (1990)", // 35min50s
-url: "https://drive.google.com/file/d/1h-o7wwZJFtpNUg-gypTIKkqIUxEHleYu/preview",
-type: "googledrive"
-},
-{
-title: "Cosmos Carl Sagan Ep.13 - Quem pode salvar a Terra", // 57min06s
-url: "https://youtu.be/qixyRRG9ZoA",
-type: "youtube"
-},
-{
-title: "Teorias da Conspiração no Universo",
-url: "https://dai.ly/x8xq9kw",
+title: "A Origem da Vida - Criação ou Evolução", // 44min52s
+url: "https://dai.ly/x9wgkv4",
 type: "dailymotion"
 },
 {
-title: "Pasteur e Koch - Medicina e revolução",
-url: "https://vkvideo.ru/video-243821613_456239017",
+title: "Mistério - Pavlov", //
+url: "https://vkvideo.ru/video-243821613_456239049",
+type: "vkvideo"
+},
+{
+title: "Contato (1997)",
+url: "https://vkvideo.ru/video-243821613_456239064",
 type: "vkvideo"
 },
 {
